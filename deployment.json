@@ -1,0 +1,40 @@
+{
+  "contractName": "BountyArbiter",
+  "network": "studionet",
+  "rpcUrl": "https://studio.genlayer.com/api",
+  "contractAddress": "0x594aB2e7afe70C8B4b9E3709da6B19abd6EC4204",
+  "explorerUrl": "https://explorer-studio.genlayer.com/address/0x594aB2e7afe70C8B4b9E3709da6B19abd6EC4204",
+  "deployer": "0xf86368EE5C46bbad16aB8371528292f5982e65aA",
+  "deployedAt": "2026-12-26T11:45:22.668Z",
+  "transactions": {
+    "deploy": "0x17ac728af63475958e3fad1b5974fe630f5a571b3f3efd58d69fcaed24fbc21b",
+    "createBounty": "0x394c43810f5e04a56aaf03f3d9f3410298513908a0874a4eb1ff83fd3f94d383",
+    "evaluateSubmission": "0x13490bdfbe005428de9dbe4bd19b72b210a3aa123be507697b510802c933e57b"
+  },
+  "summaryStats": {
+    "active_bounties": 1,
+    "total_bounties": 1,
+    "total_evaluations": 1,
+    "total_overturns": 0
+  },
+  "sampleSubmission": {
+    "additions": 48,
+    "bounty_id": "ve-lean-proof",
+    "challenger": "",
+    "deletions": 0,
+    "dispute_status": "NONE",
+    "expected_head_sha": "6c8867230a59e3bd77149888be840576becf8cd6",
+    "files_changed": 2,
+    "observed_head_sha": "6c8867230a59e3bd77149888be840576becf8cd6",
+    "patch_sha256": "23747d9de966e4f0f2ce616c091b0663285ad352f9ce9c00b4664d5b017f231e",
+    "payout_bps": 0,
+    "payout_units": 0,
+    "pr_number": 184,
+    "rationale": "JSON files added (not Lean sources); partial defs + helper thms only, no Contribution.result, no dyadic closure, no SIMD conformance thm, incomplete patch.",
+    "repo": "MuncleUscles/verified-ethereum",
+    "score": 10,
+    "submission_id": "ve-lean-proof:pr184:1",
+    "submitter": "0xf86368EE5C46bbad16aB8371528292f5982e65aA",
+    "verdict": "REJECTED"
+  }
+}
